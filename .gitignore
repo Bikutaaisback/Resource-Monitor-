@@ -1,0 +1,2 @@
+# Ignores the file named test.js located anywhere in the repository
+test.js
